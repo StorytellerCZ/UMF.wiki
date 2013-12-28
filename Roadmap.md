@@ -54,6 +54,6 @@ Also if there is update to any component then it will be included in the next ve
 ## 2.5
 * Basic unit testing (to be ported back to A3M)
 
-# 3
+# 3.0
 * Installer (to be ported back to A3M?)
 * Improved unit testing (to be ported back to A3M)
