@@ -1,0 +1,59 @@
+This is a roadmap of work that will be done specifically on this project. For the closer versions its more of a plan or what is currently being worked on. For the far off version its more like a wishlist.
+Also if there is update to any component then it will be included in the next version (depending on the severity of the update).
+
+## 0.1
+* The initial release when the three components work together fine without any great errors.
+
+## 0.2
+* Replace sql in models with Query Builder
+* Improve views
+
+## 0.3
+* Adding and removing participants from messages
+
+## 0.4
+* Design improvements to forums
+* Design improvements to messages
+
+## 0.5
+* Replace any remaining legacy code
+* Design wise integrate all three elements together more tightly
+* Improve messages interface
+
+## 0.6
+* Utilize any remaining Mahana Messaging functionality
+
+## 0.7
+* Utilize any remaining CIBB apparent functionality from the DB schema
+
+## 0.8
+* Utilize user avatars in messages and in forums
+
+## 0.9
+
+# 1.0
+* Forums have most of their functionality moved to library
+* Forum URLs and files reworked
+* Add option to limit which groups can view and do certain things in certain categories
+* Lock threads in forums
+* A common alert/notification system (of successful edits, etc.) implemented (to be ported back into A3M)
+
+# 2.0
+* Rework permissions (better forums and A3M integration or separate one for forums use)
+* Add User groups (secret, private, open)
+* User reporting
+* Block another user from sending you messages
+* Code cleanup
+
+## 2.1
+* Improve user groups pages with additional social option
+
+## 2.2
+* Ranking system? (can be turned on or off - default off)
+
+## 2.5
+* Basic unit testing (to be ported back to A3M)
+
+# 3
+* Installer (to be ported back to A3M?)
+* Improved unit testing (to be ported back to A3M)
