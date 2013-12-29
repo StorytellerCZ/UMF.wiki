@@ -2,11 +2,12 @@ This is a roadmap of work that will be done specifically on this project. For th
 Also if there is update to any component then it will be included in the next version (depending on the severity of the update).
 
 ## 0.1
-* The initial release when the three components work together fine without any great errors.
+* The initial release when the three components work together fine without any great errors (not recommended for any serious deployment).
 
 ## 0.2
 * Replace sql in models with Query Builder
 * Improve views
+* All text in lang files
 
 ## 0.3
 * Adding and removing participants from messages
@@ -17,7 +18,7 @@ Also if there is update to any component then it will be included in the next ve
 
 ## 0.5
 * Replace any remaining legacy code
-* Design wise integrate all three elements together more tightly
+* Design-wise integrate all three elements together more tightly
 * Improve messages interface
 
 ## 0.6
