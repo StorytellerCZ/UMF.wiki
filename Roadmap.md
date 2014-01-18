@@ -31,6 +31,7 @@ Also if there is update to any component then it will be included in the next ve
 * Utilize user avatars in messages and in forums
 
 ## 0.9
+* Basic Unit Testing with Travis (to be ported back into A3M)
 
 # 1.0
 * Forums have most of their functionality moved to library
@@ -38,6 +39,7 @@ Also if there is update to any component then it will be included in the next ve
 * Add option to limit which groups can view and do certain things in certain categories
 * Lock threads in forums
 * A common alert/notification system (of successful edits, etc.) implemented (to be ported back into A3M)
+* Composer
 
 # 2.0
 * Rework permissions (better forums and A3M integration or separate one for forums use)
@@ -52,9 +54,7 @@ Also if there is update to any component then it will be included in the next ve
 ## 2.2
 * Ranking system? (can be turned on or off - default off)
 
-## 2.5
-* Basic unit testing (to be ported back to A3M)
-
 # 3.0
 * Installer (to be ported back to A3M?)
 * Improved unit testing (to be ported back to A3M)
+* Framework independent?
