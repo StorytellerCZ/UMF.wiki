@@ -6,11 +6,11 @@ Also if there is update to any component then it will be included in the next ve
 
 ## 0.2
 * Replace sql in models with Query Builder
-* Improve views
 * All text in views is from lang files
 
 ## 0.3
 * Adding and removing participants from messages
+* Improve views
 
 ## 0.4
 * Design improvements to forums
