@@ -19,7 +19,6 @@ Also if there is update to any component then it will be included in the next ve
 ## 0.5
 * Replace any remaining legacy code
 * Design-wise integrate all three elements together more tightly
-* Improve messages interface
 
 ## 0.6
 * Utilize any remaining Mahana Messaging functionality
