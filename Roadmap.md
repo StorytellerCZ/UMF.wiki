@@ -10,7 +10,9 @@ Also if there is update to any component then it will be included in the next ve
 
 ## 0.3
 * Adding and removing participants from messages
+* #2 Quoting previous posts on the forum in the new post
 * Update Bootstrap to 3.1.0
+* Update jQuery to 2.1.0
 * Improve views
 
 ## 0.4
