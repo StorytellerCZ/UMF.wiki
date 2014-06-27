@@ -14,6 +14,7 @@ Also if there is update to any component then it will be included in the next ve
 * Update jQuery to 2.1.1
 
 ## 0.4
+* Update Bootstrap to 3.2.0
 * Add CKEditor
 * #2 Quoting previous posts on the forum in the new post
 * Design improvements to forums
