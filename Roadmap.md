@@ -17,11 +17,11 @@ Also if there is update to any component then it will be included in the next ve
 * Update Bootstrap to 3.2.0
 * Add CKEditor
 * #2 Quoting previous posts on the forum in the new post
-* Design improvements to forums
-* Design improvements to messages
 
 ## 0.5
 * Replace any remaining legacy code
+* Design improvements to forums
+* Design improvements to messages
 * Design-wise integrate all three elements together more tightly
 
 ## 0.6
