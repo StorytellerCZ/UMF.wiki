@@ -23,6 +23,7 @@ Also if there is update to any component then it will be included in the next ve
 * Design improvements to forums
 * Design improvements to messages
 * Design-wise integrate all three elements together more tightly
+* Full upgrade to CI3
 
 ## 0.6
 * Utilize any remaining Mahana Messaging functionality
