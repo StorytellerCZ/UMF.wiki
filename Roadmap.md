@@ -33,6 +33,7 @@ Also if there is update to any component then it will be included in the next ve
 
 ## 0.8
 * Utilize user avatars in messages and in forums
+* TOS and Privacy policy management (to be ported back into A3M)
 
 ## 0.9
 * Basic Unit Testing with Travis (to be ported back into A3M)
